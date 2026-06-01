@@ -1,1 +1,1 @@
-print("merhaba dünya")
+print("merhaba insanlar")
